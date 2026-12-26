@@ -38,7 +38,7 @@
         "listsAllCases": true
       },
       "footprint": {
-        "npmPackages": 51,
+        "npmPackages": 52,
         "engines": "^18.18.0 || ^20.9.0 || >=21.1.0"
       }
     },
@@ -57,7 +57,7 @@
         "note": "TAP only (--tap); JUnit needs an external converter"
       },
       "footprint": {
-        "npmPackages": 132,
+        "npmPackages": 129,
         "engines": "^22.20 || ^24.12 || >=26"
       }
     }

@@ -98,7 +98,7 @@ require_exact_npm_pin "labs/system/package.json" "@storybook/addon-vitest" "10.6
 require_exact_npm_pin "labs/system/package.json" "@storybook/web-components-vite" "10.5.2"
 require_exact_npm_pin "labs/system/package.json" "@vitest/browser-playwright" "4.1.12"
 require_exact_npm_pin "labs/system/package.json" "storybook" "10.6.3"
-require_exact_npm_pin "labs/system/package.json" "vite" "8.3.5"
+require_exact_npm_pin "labs/system/package.json" "vite" "8.3.7"
 require_exact_npm_pin "labs/system/package.json" "vitest" "4.1.12"
 if grep -Fq '"@storybook/test-runner"' "$root/labs/system/package.json"; then
   echo "DEPRECATED  remove @storybook/test-runner from labs/system/package.json" >&2

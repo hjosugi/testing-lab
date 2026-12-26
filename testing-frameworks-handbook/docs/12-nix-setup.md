@@ -113,7 +113,7 @@ Brokerを使うbranch/pending/WIP/deploy policyは
 ## Storybook/Vitest browser componentの1 command実行
 
 同じ`node` shellと`labs/system/package-lock.json`からStorybook 10.6.3、
-Vitest 4.1.12、Vite 8.3.5、Web Components renderer、accessibility addonを
+Vitest 4.1.12、Vite 8.3.7、Web Components renderer、accessibility addonを
 復元します。Nixが供給して`verify:browser-lock`で照合するPlaywright Chromiumを
 Vitest browser providerでも使うため、system browserやglobal packageは不要です。
 

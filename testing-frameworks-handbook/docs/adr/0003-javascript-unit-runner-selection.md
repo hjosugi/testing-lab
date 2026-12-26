@@ -33,7 +33,7 @@ Mocha + `node:assert`、AVA + Sinonのように組合せで選ぶため、runner
 | 意図的failureのexit code | 非0 | 非0 | 非0 |
 | failure出力: test名 / source line / 両方の値 / structured diff | すべてあり | すべてあり | すべてあり |
 | JUnit系XML | built-in `junit` reporter | built-in `xunit` reporter | なし（TAPのみ、converter必要） |
-| npm依存（transitive） | 0 | 51 package | 132 package |
+| npm依存（transitive） | 0 | 52 package | 129 package |
 | Node engine | Node本体に同梱 | `^18.18.0 \|\| ^20.9.0 \|\| >=21.1.0` | `^22.20 \|\| ^24.12 \|\| >=26` |
 | file内の並列 | `concurrency`指定でsubtestを並列 | file内は直列、`--parallel`でfile単位 | 既定でfile内並列、fileごとにworker |
 | unawaited rejection（#7の実測） | exit 1 | exit 7 | exit 1 |
@@ -43,7 +43,7 @@ discovery・lifecycle・isolation・parallel schedulingの詳細な実測は[`la
 ### Maintenance / security / runtime compatibility
 
 - node:testはNode本体と同じrelease/security processに乗り、追加のsupply chainがありません。
-- Mocha（51 package）とAVA（132 package）はlockfileとDependabotで管理でき、どちらも活発にreleaseされています。ただしAVA 8のengine範囲は狭く、Node LTS更新がrunner更新待ちになるriskがあります。
+- Mocha（52 package）とAVA（129 package）はlockfileとDependabotで管理でき、どちらも活発にreleaseされています。ただしAVA 8のengine範囲は狭く、Node LTS更新がrunner更新待ちになるriskがあります。
 - CI/IDE: 3者ともVS Code等のtest explorer拡張がありますが、node:testとMochaはJUnit XMLをplugin無しで出せます。
 
 star数、download数、最終更新日は判断材料にしていません。
